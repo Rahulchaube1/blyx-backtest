@@ -4,6 +4,9 @@
 
 A walk-forward evaluation framework for single-series forecasts, written in Blyx. Plan chronological training and test windows, leave a gap for delayed labels, and compare your forecasts with last-value and training-mean baselines on identical observations.
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-backtest](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-backtest.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-backtest)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-backtest** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-backtest-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/backtest#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-backtest-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-backtest-starter-0.1.0.zip)
