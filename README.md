@@ -70,3 +70,20 @@ Run the documented tests, then open a pull request with a small input that repro
 [Blyx website](https://www.blyx-lang.space/) · [BlyxTorch](https://www.blyx-lang.space/packages/blyxtorch) · [Handbook](https://doc.blyx-lang.space/) · [Community](https://www.blyx-lang.space/community)
 
 Support Rahul’s open-source work through [GitHub Sponsors](https://github.com/sponsors/Rahulchaube1) or [Buy Me a Coffee](https://buymeacoffee.com/rahulchaube).
+
+<!-- blyx-installation-check -->
+## Check the installation
+
+After extracting the Nest archive, run this command from the directory containing `vendor/`. The check uses the Blyx 0.2.3 general native toolchain.
+
+```sh
+blyxc native-run vendor/backtest/verify_install.blyx
+```
+
+On success it prints `backtest: installation checks passed` and exits with status 0. A failure prints its check number and description on standard error and exits with status 1. The cases exercise the installed implementation with its reference inputs and edge cases.
+
+To call the 17 checks from your own Blyx test program, import `vendor::backtest::verification` and call `backtest_verify_install()`. The function returns zero on success or the first failed check number. Pass the number to `backtest_check_name(code)` to retrieve the description.
+
+The [Blyx framework editor source](https://github.com/Rahulchaube1/blyxxxx/tree/framework-editors-2026.12/editors/frameworks) also documents the editor editions.
+
+<!-- /blyx-installation-check -->
