@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(backtest_batch_header());
+    println!(backtest_batch_record("9\t3\t2\t1\t2\t0"));
+    println!(backtest_batch_record("9\t3\t2\t1\t2\t1"));
+}
