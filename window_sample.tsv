@@ -1,0 +1,3 @@
+trace_id	fold	window	gap	horizon	initial	n
+request-42	0	2	1	2	3	9
+request-42	1	2	1	2	3	9
